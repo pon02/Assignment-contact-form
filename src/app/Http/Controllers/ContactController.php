@@ -7,7 +7,7 @@ use App\Models\Contact;
 use App\Http\Requests\ContactRequest;
 use App\Models\Category;
 use Maatwebsite\Excel\Facades\Excel;
-use App\Exports\ContactsExport;
+use App\Exports\ContactExport;
 
 class ContactController extends Controller
 {
@@ -29,22 +29,21 @@ class ContactController extends Controller
         $category = Category::find($contact['category_id']);
         $contact['category_name'] = $category ? $category->content : '-';
 
-
-        if ($request->has('back')) {
-            $request->flash();
-            return redirect()->route('contacts.index');
-        }
-
         return view('contacts.confirm', compact('contact'));
     }
 
-    public function store(ContactRequest $request)
+    public function back(Request $request)
     {
-        $tel = $request->tel1 . $request->tel2 . $request->tel3;
+        $request->flash();
+        return redirect()->route('contacts.index');
+    }
+
+    public function store(Request $request)
+    {
+        // 隠しフィールドから値を取得
         $contact = $request->only([
-            'category_id', 'first_name', 'last_name', 'gender', 'email', 'address', 'building', 'detail'
+            'category_id', 'first_name', 'last_name', 'gender', 'email', 'address', 'building', 'detail', 'tel'
         ]);
-        $contact['tel'] = $tel;
 
         Contact::create($contact);
 
@@ -94,6 +93,6 @@ class ContactController extends Controller
 
         $contacts = $query->get();
 
-        return Excel::download(new ContactsExport($contacts), 'contacts.csv');
+        return Excel::download(new ContactExport($contacts), 'contacts.csv');
     }
 }
