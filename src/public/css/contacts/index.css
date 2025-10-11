@@ -1,0 +1,256 @@
+.contact__content {
+    margin: 60px auto;
+    width: 60vw;
+    color: #8B7969;
+}
+
+.contact-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-family: 'Inika';
+}
+
+.contact-table__row {
+    height: 38px;
+}
+
+.contact-table__header {
+    width: 33%;
+    text-align: left;
+    font-size: 20px;
+    color: #8B7969;
+    vertical-align: middle;
+    padding: 10px 20px;
+}
+
+.contact-table__row:last-of-type .contact-table__header {
+    vertical-align: top;
+    padding-top: 14px;
+}
+
+.contact-table__data {
+    padding: 8px 10px;
+    vertical-align: middle;
+    width: 67%;
+}
+
+.required {
+    color: #FF9494;
+    margin-left: 5px;
+}
+
+.input-text {
+    width: 100%;
+    height: 38px;
+    background: #F4F4F4;
+    border: none;
+    padding: 8px 10px;
+    color: #8B7969;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+.name-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+.tel-inputs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.tel-input {
+    width: 140px;
+    text-align: center;
+}
+
+.input-text::placeholder,
+.input-textarea::placeholder {
+    color: #BEB1A6;
+    font-size: 14px;
+    font-family: 'Inika';
+}
+
+.gender-options {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+}
+
+.gender-options label {
+    font-size: 18px;
+    color: #8B7969;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #8B7969;
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+    vertical-align: middle;
+    position: relative;
+    margin-right: 8px;
+    transition: all 0.2s ease;
+}
+
+input[type="radio"]:checked {
+    background-color: #8B7969;
+    border-color: #8B7969;
+}
+
+input[type="radio"]:hover {
+    box-shadow: 0 0 3px #8B796980;
+}
+
+input[type="radio"]:focus-visible {
+    outline: 2px solid #BEB1A6;
+    outline-offset: 2px;
+}
+
+.input-select {
+    width: 100%;
+    height: 38px;
+    background: #F4F4F4;
+    border: none;
+    color: #8B7969;
+    font-size: 18px;
+    appearance: none;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.input-select {
+    width: 100%;
+    height: 38px;
+    background: #F4F4F4;
+    border: none;
+    appearance: none;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    position: relative;
+    font-size: 18px;
+    color: #8B7969;
+}
+
+.input-select-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.input-select-wrapper::after {
+    content: "▼";
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8B7969;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.input-select-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.input-select-wrapper::after {
+    content: "▼";
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #BEB1A6;
+    font-size: 20px;
+    pointer-events: none;
+}
+
+.input-textarea {
+    width: 100%;
+    height: 128px;
+    background: #F4F4F4;
+    border: none;
+    color: #8B7969;
+    font-size: 18px;
+    padding: 8px 12px;
+    resize: none;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+.form__error {
+    height: 16px;
+    margin-top: 4px;
+    font-size: 14px;
+    color: #FF9494;
+}
+
+.form__error--name {
+    height: 16px;
+    margin-top: 4px;
+    font-size: 14px;
+    color: #FF9494;
+    display: flex;
+    gap: 200px;
+    width: 100%;
+}
+
+.form__button {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.form__button-submit {
+    width: 160px;
+    height: 46px;
+    padding: 5px 40px;
+    font-size: 20px;
+    background: #82756A;
+    color: #FFF;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form__button-submit:hover {
+    opacity: 0.9;
+}
+
+.contact__content,
+.contact__content input,
+.contact__content select,
+.contact__content textarea,
+.contact__content button,
+.contact-table__header,
+.input-text::placeholder,
+.input-textarea::placeholder {
+    font-family: 'Inika', 'Noto Sans JP';
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #F4F4F4 inset !important;
+    -webkit-text-fill-color: #8B7969 !important;
+    caret-color: #8B7969;
+}

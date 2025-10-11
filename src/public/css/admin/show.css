@@ -1,0 +1,116 @@
+.detail {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 805px;
+    height: 858px;
+    background: #ffffff;
+    border: 1px solid #8B7969;
+    padding: 40px 50px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transform: translate(-50%, -50%);
+    font-family: 'Inika','Noto sans JP';
+}
+
+.detail__content {
+    position: relative;
+    width: 700px;
+    height: 95%;
+    background: #ffffff;
+    padding: 40px 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    color: #8B7969;
+    font-family: 'Inika';
+}
+
+.detail__button--close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 36px;
+    height: 36px;
+    border: 2px solid #8B7969;
+    border-radius: 50%;
+    background: none;
+    color: #8B7969;
+    font-size: 26px;
+    line-height: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    font-family: Arial, san-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.detail__button--close:hover {
+    background: #8B7969;
+    color: #fff;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+
+.detail-table__row {
+    height: 60px;
+}
+
+.detail-table__header {
+    width: 40%;
+    text-align: left;
+    padding: 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #8B7969;
+    vertical-align: top;
+}
+
+.detail-table__data {
+    width: 413px;
+    font-size: 20px;
+    color: #8B7969;
+    padding: 10px 0;
+    vertical-align: middle;
+    line-height: 1.6;
+    vertical-align: top;
+}
+
+.detail-table__data:last-child {
+    word-break: break-word;
+}
+
+.detail-table__data .detail__text {
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.delete-form__button {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.delete-form__button--submit {
+    background: #BA370D;
+    border: 1px solid #BA370D;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 8px 20px;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.delete-form__button--submit:hover {
+    background: #f49e9e;
+    color: #FFFFFF;
+}

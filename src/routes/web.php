@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ContactController;
 
 /*
 |--------------------------------------------------------------------------
@@ -13,6 +14,15 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
+Route::get('/', [ContactController::class, 'index'])->name('contacts.index');
+Route::post('/confirm', [ContactController::class, 'confirm'])->name('contacts.confirm');
+Route::post('/contacts', [ContactController::class, 'store'])->name('contacts.store');
+
+Route::middleware('auth')->group(function () {
+    Route::get('/admin', [ContactController::class, 'indexAdmin']);
+    Route::delete('/contacts/delete', [ContactController::class, 'destroy'])->name('contacts.destroy');
+    Route::get('/contacts/search', [ContactController::class, 'search'])->name('contacts.search');
+    Route::get('/contacts/{id}', [ContactController::class, 'show'])->name('contacts.show');
+    Route::get('/contacts/export', [ContactController::class, 'export'])->name('contacts.export');
+
 });
