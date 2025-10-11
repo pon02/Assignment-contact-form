@@ -17,6 +17,7 @@ use App\Http\Controllers\ContactController;
 Route::get('/', [ContactController::class, 'index'])->name('contacts.index');
 Route::post('/confirm', [ContactController::class, 'confirm'])->name('contacts.confirm');
 Route::post('/contacts', [ContactController::class, 'store'])->name('contacts.store');
+Route::post('/contacts/back', [ContactController::class, 'back'])->name('contacts.back');
 
 Route::middleware('auth')->group(function () {
     Route::get('/admin', [ContactController::class, 'indexAdmin']);

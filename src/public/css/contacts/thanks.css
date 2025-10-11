@@ -25,7 +25,6 @@ body {
     font-size: 280px;
     font-weight: bold;
     color: #8B79690D;
-    /* 背景に溶け込む淡い文字 */
     white-space: nowrap;
     pointer-events: none;
     user-select: none;
@@ -35,7 +34,6 @@ body {
 .thanks__content {
     position: absolute;
     top: 48%;
-    /* thank you のやや上に */
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 2;
@@ -49,18 +47,28 @@ body {
     margin-bottom: 60px;
 }
 
+.home__button {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .home__button--link {
-    display: inline-block;
-    width: 140px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
     height: 46px;
-    padding: 10px 40px;
     background-color: #82756A;
     color: #FFFFFF;
     font-size: 20px;
+    font-weight: normal;
     text-decoration: none;
     border: none;
     cursor: pointer;
-    line-height: 26px;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
 }
 
 .home__button--link:hover {

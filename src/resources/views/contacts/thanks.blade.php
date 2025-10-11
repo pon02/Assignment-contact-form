@@ -15,7 +15,7 @@
     <div class="thanks__content">
       <h2 class="thanks__heading">お問い合わせありがとうございました</h2>
       <div class="home__button">
-        <a href="/" class="home__button--link">HOME</a>
+        <a href="{{ route('contacts.index') }}" class="home__button--link">HOME</a>
       </div>
     </div>
   </div>
