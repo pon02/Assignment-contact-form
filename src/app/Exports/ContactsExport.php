@@ -25,7 +25,7 @@ class ContactsExport implements FromCollection, WithHeadings
                 '電話番号' => $contact->tel,
                 '住所' => $contact->address,
                 '建物名' => $contact->building,
-                'お問い合わせ種類' => $contact->category->content ?? '-',
+                'お問い合わせ種類' => $contact->category ? $contact->category->content : '-',
                 'お問い合わせ内容' => $contact->detail,
                 '作成日' => $contact->created_at->format('Y-m-d H:i'),
             ];

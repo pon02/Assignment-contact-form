@@ -22,7 +22,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/admin', [ContactController::class, 'indexAdmin']);
     Route::delete('/contacts/delete', [ContactController::class, 'destroy'])->name('contacts.destroy');
     Route::get('/contacts/search', [ContactController::class, 'search'])->name('contacts.search');
-    Route::get('/contacts/{id}', [ContactController::class, 'show'])->name('contacts.show');
     Route::get('/contacts/export', [ContactController::class, 'export'])->name('contacts.export');
+    Route::get('/contacts/{id}', [ContactController::class, 'show'])->name('contacts.show');
 
 });

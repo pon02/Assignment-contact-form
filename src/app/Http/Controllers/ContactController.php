@@ -94,8 +94,6 @@ class ContactController extends Controller
 
         $contacts = $query->get();
 
-        dd($contacts);
-
         return Excel::download(new ContactsExport($contacts), 'contacts.csv');
     }
 }
