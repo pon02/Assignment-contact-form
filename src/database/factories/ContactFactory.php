@@ -48,7 +48,7 @@ class ContactFactory extends Factory
             'last_name' => $this->faker->lastName,
             'gender' => $gender,
             'email' => $this->faker->lexify('??????') . '@example.com',
-            'tel' => $this->faker->numerify('090-####-####'),
+            'tel' => $this->faker->numerify('090########'),
             'address' => $this->faker->streetAddress,
             'building' => $this->faker->secondaryAddress,
             'detail' => $details[$categoryId],

@@ -26,7 +26,7 @@ return [
     'different' => ':attributeと:otherには異なる値を指定してください',
     'digits' => ':attributeは:digits桁で指定してください',
     'digits_between' => ':attributeは:min〜:max桁で指定してください',
-    'email' => ':attributeは有効なメールアドレス形式で入力してください',
+    'email' => ':attributeはメールアドレス形式で入力してください',
     'exists' => '選択された:attributeは無効です',
     'file' => ':attributeはファイルである必要があります',
     'filled' => ':attributeの値は必須です',
@@ -79,7 +79,7 @@ return [
     'numeric' => ':attributeは数値で入力してください',
     'present' => ':attributeは存在している必要があります',
     'regex' => ':attributeの形式が無効です',
-    'required' => ':attributeは必須項目です',
+    'required' => ':attributeを入力してください',
     'required_if' => ':otherが:valueの場合、:attributeは必須です',
     'same' => ':attributeと:otherが一致しません',
     'size' => [
@@ -104,6 +104,8 @@ return [
         'building' => '建物名',
         'category_id' => 'お問い合わせの種類',
         'content' => 'お問い合わせ内容',
+        'name' => 'お名前',
+        'password' => 'パスワード'
     ],
 
 ];
