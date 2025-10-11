@@ -209,7 +209,7 @@ input[type="radio"]:focus-visible {
     font-size: 14px;
     color: #FF9494;
     display: flex;
-    gap: 200px;
+    gap: 255px;
     width: 100%;
 }
 
